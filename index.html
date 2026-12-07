@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROYAL ESTATE — Hashamatli Ko'chmas Mulk Bozor</title>
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 for crisp icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="crown-icon"><i class="fa-solid fa-crown"></i></div>
+      <div class="preloader-brand">ROYAL ESTATE</div>
+      <div class="preloader-bar"><div class="preloader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-crown"></i></span>
+        <div class="logo-text">
+          <span class="logo-title">ROYAL ESTATE</span>
+          <span class="logo-sub">LUXURY REALTY</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Bosh sahifa</a>
+        <a href="#catalog" class="nav-link">Uylar</a>
+        <a href="#about" class="nav-link">Biz haqimizda</a>
+        <a href="#services" class="nav-link">Xizmatlar</a>
+        <a href="#contact" class="nav-link">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#favorites" class="fav-nav-btn" aria-label="Sevimli uylar">
+          <i class="fa-regular fa-heart"></i>
+          <span id="favCount" class="fav-badge">0</span>
+        </a>
+        <a href="#catalog" class="btn btn-gold nav-cta">Uy sotib olish</a>
+        <button class="hamburger" id="hamburger" aria-label="Menyu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge fade-up">
+        <i class="fa-solid fa-gem"></i> O'ZBEKISTONDAGI №1 PREMIUM KO'CHMAS MULK PLATFORMASI
+      </div>
+      <h1 class="hero-title fade-up">Orzuyingizdagi uy shu yerdan boshlanadi</h1>
+      <p class="hero-subtitle fade-up">
+        Toshkent, Samarqand, Buxoro va O'zbekistonning eng nufuzli hududlaridagi eksklyuziv villalar, zamonaviy rezidensiyalar va hashamatli xonadonlar to'plami.
+      </p>
+
+      <!-- Hero Search Form -->
+      <form id="heroSearchForm" class="hero-search glass-panel fade-up">
+        <div class="search-field">
+          <label for="heroCity"><i class="fa-solid fa-location-dot"></i> Shahar</label>
+          <select id="heroCity">
+            <option value="all">Barcha shaharlar</option>
+            <option value="Toshkent">Toshkent</option>
+            <option value="Samarqand">Samarqand</option>
+            <option value="Buxoro">Buxoro</option>
+            <option value="Andijon">Andijon</option>
+            <option value="Namangan">Namangan</option>
+            <option value="Farg'ona">Farg'ona</option>
+          </select>
+        </div>
+
+        <div class="search-divider"></div>
+
+        <div class="search-field">
+          <label for="heroType"><i class="fa-solid fa-house-chimney"></i> Uy turi</label>
+          <select id="heroType">
+            <option value="all">Barcha turlar</option>
+            <option value="Zamonaviy villa">Zamonaviy villa</option>
+            <option value="Hashamatli qasr">Hashamatli qasr</option>
+            <option value="Zamonaviy kvartira">Zamonaviy kvartira</option>
+            <option value="Yevropa uslubidagi uy">Yevropa uslubidagi uy</option>
+            <option value="Minimalist uy">Minimalist uy</option>
+            <option value="Dala hovli">Dala hovli</option>
+          </select>
+        </div>
+
+        <div class="search-divider"></div>
+
+        <div class="search-field">
+          <label for="heroPrice"><i class="fa-solid fa-tag"></i> Narx oralig'i (UZS)</label>
+          <select id="heroPrice">
+            <option value="all">Istalgan narx</option>
+            <option value="0-3000000000">3 mlrd UZS gacha</option>
+            <option value="3000000000-7000000000">3 mlrd – 7 mlrd UZS</option>
+            <option value="7000000000-15000000000">7 mlrd – 15 mlrd UZS</option>
+            <option value="15000000000-999999999999">15 mlrd UZS dan yuqori</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-gold hero-search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i> Qidirish
+        </button>
+      </form>
+
+      <!-- Animated Statistics -->
+      <div class="hero-stats fade-up">
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="30">0</span>+</div>
+          <div class="stat-label">Premium uylar</div>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="15">0</span>+</div>
+          <div class="stat-label">Shaharlar</div>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="100">0</span>+</div>
+          <div class="stat-label">Mijozlar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Properties Carousel Section -->
+  <section class="section featured-section">
+    <div class="container">
+      <div class="section-header-flex">
+        <div>
+          <span class="section-tag">EKSKLYUZIV TAKLIFLAR</span>
+          <h2 class="section-title">Tanlangan Hashamatli Uylar</h2>
+        </div>
+        <div class="carousel-controls">
+          <button id="carouselPrev" class="carousel-arrow" aria-label="Oldingi">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <button id="carouselNext" class="carousel-arrow" aria-label="Keyingi">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel-wrapper" id="carouselWrapper">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- Featured items injected by JS -->
+        </div>
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </section>
+
+  <!-- Full Property Catalog & Filters -->
+  <section id="catalog" class="section catalog-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">PREMIUM KATALOG</span>
+        <h2 class="section-title">Barcha Ko'chmas Mulk Obyektlari</h2>
+        <p class="section-desc">30 ta noyob va sinchkovlik bilan tanlangan premium obyektlar orasidan o'zingizga mosini toping.</p>
+      </div>
+
+      <!-- Filter & Search Control Bar -->
+      <div class="filter-bar glass-panel">
+        <div class="filter-grid">
+          <div class="filter-group">
+            <label for="filterSearch">Uy nomi bo'yicha qidirish</label>
+            <div class="input-icon-wrap">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="filterSearch" placeholder="Masalan: Imperial Villa..." />
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterCity">Shahar</label>
+            <select id="filterCity">
+              <option value="all">Barcha shaharlar</option>
+              <option value="Toshkent">Toshkent</option>
+              <option value="Samarqand">Samarqand</option>
+              <option value="Buxoro">Buxoro</option>
+              <option value="Andijon">Andijon</option>
+              <option value="Namangan">Namangan</option>
+              <option value="Farg'ona">Farg'ona</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterRooms">Xonalar soni</label>
+            <select id="filterRooms">
+              <option value="all">Barchasi</option>
+              <option value="3">3 xona</option>
+              <option value="4">4 xona</option>
+              <option value="5">5 xona</option>
+              <option value="6">6+ xona</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterMinPrice">Min. narx (UZS)</label>
+            <input type="number" id="filterMinPrice" placeholder="Masalan: 2000000000" step="100000000" />
+          </div>
+
+          <div class="filter-group">
+            <label for="filterMaxPrice">Maks. narx (UZS)</label>
+            <input type="number" id="filterMaxPrice" placeholder="Masalan: 15000000000" step="100000000" />
+          </div>
+
+          <div class="filter-group">
+            <label for="filterSort">Saralash</label>
+            <select id="filterSort">
+              <option value="default">Standart tartib</option>
+              <option value="cheapest">Eng arzonlari avval</option>
+              <option value="expensive">Eng qimmatlari avval</option>
+              <option value="newest">Eng yangilari avval</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-footer">
+          <span id="resultsCount" class="results-count">Jami: 30 ta uy topildi</span>
+          <button id="resetFilters" class="btn btn-outline-sm">
+            <i class="fa-solid fa-rotate-left"></i> Filtrlarni tozalash
+          </button>
+        </div>
+      </div>
+
+      <!-- Property Grid -->
+      <div id="propertyGrid" class="property-grid">
+        <!-- 30 Property Cards rendered via JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="empty-state hidden">
+        <i class="fa-regular fa-building"></i>
+        <h3>Hech qanday uy topilmadi</h3>
+        <p>Qidiruv parametrlarini o'zgartirib ko'ring yoki barcha filtrlarni tozalang.</p>
+        <button id="emptyResetBtn" class="btn btn-gold">Barcha uylarni ko'rsatish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Favorites Section -->
+  <section id="favorites" class="section favorites-section">
+    <div class="container">
+      <div class="section-header-flex">
+        <div>
+          <span class="section-tag">SHAXSIY TO'PLAM</span>
+          <h2 class="section-title">Sevimli Uylaringiz</h2>
+        </div>
+        <button id="clearFavoritesBtn" class="btn btn-outline-sm hidden">
+          <i class="fa-regular fa-trash-can"></i> Ro'yxatni tozalash
+        </button>
+      </div>
+
+      <div id="favoritesGrid" class="property-grid">
+        <!-- Saved favorites rendered here -->
+      </div>
+
+      <div id="favoritesEmpty" class="favorites-empty glass-panel">
+        <i class="fa-regular fa-heart"></i>
+        <h3>Sevimlilar ro'yxati hozircha bo'sh</h3>
+        <p>Yoqqan uylaringizdagi yurakcha belgisini bosing va ularni shu yerda saqlab qo'ying.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Why Choose Us Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Royal Estate Architecture" loading="lazy" />
+          </div>
+          <div class="about-experience glass-panel">
+            <span class="exp-num">12+</span>
+            <span class="exp-text">Yillik xalqaro tajriba va ishonch</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-tag">NEGA AYNAN ROYAL ESTATE?</span>
+          <h2 class="section-title">Hashamat va Ishonchning Oliy Standarti</h2>
+          <p class="about-text">
+            ROYAL ESTATE — bu shunchaki ko'chmas mulk agentligi emas, balki sizning turmush tarzingizga mos keladigan noyob arxitektura durdonalarini topishga ixtisoslashgan xalqaro darajadagi platformadir.
+          </p>
+
+          <div class="why-cards">
+            <div class="why-card">
+              <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div>
+                <h4>100% Yuridik Kafolat</h4>
+                <p>Har bir obyekt hujjatlari xalqaro yuristlar jamoasi tomonidan to'liq tekshiriladi.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <div class="why-icon"><i class="fa-solid fa-crown"></i></div>
+              <div>
+                <h4>Eksklyuziv Baza</h4>
+                <p>Ochiq bozorda mavjud bo'lmagan yopiq VIP rezidensiyalar va villalarga kirish imkoniyati.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <div class="why-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+              <div>
+                <h4>Shaxsiy Konsyerj Xizmati</h4>
+                <p>Obyektni ko'rishdan tortib, kalitlarni topshirishgacha bo'lgan barcha jarayonlarda VIP hamrohlik.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">XIZMATLARIMIZ</span>
+        <h2 class="section-title">Premium Darajadagi Xizmatlar</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card glass-panel">
+          <div class="service-icon"><i class="fa-solid fa-key"></i></div>
+          <h3>Elite Uy Sotib Olish</h3>
+          <p>Mijozning barcha istaklariga mos keluvchi hashamatli uylar va villalarni tanlash hamda bitimni rasmiylashtirish.</p>
+        </div>
+
+        <div class="service-card glass-panel">
+          <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Investitsion Konsalting</h3>
+          <p>Yuqori daromad keltiruvchi ko'chmas mulk loyihalariga xavfsiz sarmoya kiritish bo'yicha ekspert tahlili.</p>
+        </div>
+
+        <div class="service-card glass-panel">
+          <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+          <h3>Interyer va Arxitektura</h3>
+          <p>Xarid qilingan obyektlarni jahon standartlari asosida dizayn qilish va ta'mirlash xizmatlari.</p>
+        </div>
+
+        <div class="service-card glass-panel">
+          <div class="service-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          <h3>Yuridik va Notarial Ko'mak</h3>
+          <p>Kadastr, soliq va mulk huquqini ro'yxatdan o'tkazish jarayonlarini to'liq nazorat qilish.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">MIJOZLAR FIKRI</span>
+        <h2 class="section-title">Bizga Ishongan Mijozlarimiz</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card glass-panel">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "ROYAL ESTATE jamoasi yordamida Mirzo Ulug'bek tumanidan ajoyib villa xarid qildik. Hujjatlar atigi 3 kun ichida rasmiylashtirildi. Xizmat sifati haqiqatan ham xalqaro darajada!"
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AK</div>
+            <div>
+              <h5>Alisher Karimov</h5>
+              <span>Tadbirkor, Toshkent</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card glass-panel">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "Samarqanddan zamonaviy uy qidirayotgan edik. Platformadagi filtrlar va batafsil ma'lumotlar tanlovni juda osonlashtirdi. Menejerlar har bir savolimizga tezkor javob berishdi."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MR</div>
+            <div>
+              <h5>Madina Rahmonova</h5>
+              <span>Arxitektor, Samarqand</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card glass-panel">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "Investitsiya maqsadida ikkita pentxaus sotib oldim. ROYAL ESTATE mutaxassislari bozor narxlarini aniq tahlil qilib, eng foydali variantlarni taklif qilishdi."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JT</div>
+            <div>
+              <h5>Jahongir Tursunov</h5>
+              <span>Investor, Toshkent</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section class="section faq-section">
+    <div class="container faq-container">
+      <div class="section-header text-center">
+        <span class="section-tag">KO'P BERILADIGAN SAVOLLAR</span>
+        <h2 class="section-title">Savol va Javoblar</h2>
+      </div>
+
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Uylarni jonli tarzda borib ko'rish mumkinmi?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="accordion-body">
+            <p>Albatta! Har bir obyekt sahifasidagi "Sotuvchi bilan bog'lanish" tugmasi orqali yoki telefon raqamlarimizga qo'ng'iroq qilib, o'zingizga qulay vaqtda shaxsiy ko'rik (VIP-tur) belgilashingiz mumkin.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Kredit yoki bo'lib to'lash imkoniyatlari mavjudmi?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="accordion-body">
+            <p>Ha, ko'plab yangi qurilgan turar-joy majmualari va villalar uchun 12 oydan 36 oygacha foizsiz bo'lib to'lash hamda hamkor banklar orqali ipoteka kreditlari mavjud.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Chet el fuqarolari O'zbekistondan ko'chmas mulk sotib ola oladimi?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="accordion-body">
+            <p>Ha, O'zbekiston Respublikasi qonunchiligiga muvofiq xorijiy fuqarolar ham belgilangan tartibda ko'chmas mulk sotib olish huquqiga ega. Bizning yuristlarimiz barcha hujjatlarni tayyorlashda yordam beradi.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Barcha uylarning hujjatlari tayyormi?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="accordion-body">
+            <p>ROYAL ESTATE katalogiga faqat kadastr hujjatlari to'liq tekshirilgan, taqiq va qarzdorligi bo'lmagan ishonchli obyektlar kiritiladi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">BIZ BILAN BOG'LANING</span>
+          <h2 class="section-title">Shaxsiy Konsultatsiya Oling</h2>
+          <p class="contact-desc">
+            Mutaxassislarimiz sizning barcha savollaringizga javob berishga va orzuyingizdagi uyni topishda yordam berishga tayyor.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span>Telefon raqamlarimiz</span>
+                <a href="tel:+998901234567">+998 90 123 45 67</a>
+                <a href="tel:+998912345678">+998 91 234 56 78</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-brands fa-telegram"></i></div>
+              <div>
+                <span>Telegram</span>
+                <a href="https://t.me/royal_estate_uz" target="_blank" rel="noopener">@royal_estate_uz</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+              <div>
+                <span>Instagram</span>
+                <a href="https://instagram.com/royalestate.uz" target="_blank" rel="noopener">@royalestate.uz</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span>Ofis manzili</span>
+                <p>Tashkent, Uzbekistan</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap glass-panel">
+          <h3>Xabar Yuborish</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contactName">To'liq ismingiz *</label>
+              <input type="text" id="contactName" placeholder="Masalan: Sardor Valiyev" required />
+              <small class="error-msg" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactPhone">Telefon raqamingiz *</label>
+              <input type="tel" id="contactPhone" placeholder="+998 90 123 45 67" required />
+              <small class="error-msg" id="phoneError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Xabaringiz *</label>
+              <textarea id="contactMessage" rows="4" placeholder="Qaysi uy yoki xizmat sizni qiziqtirmoqda?" required></textarea>
+              <small class="error-msg" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-block">
+              <i class="fa-solid fa-paper-plane"></i> Xabarni yuborish
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter & Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="newsletter-box glass-panel">
+        <div class="newsletter-text">
+          <h3>Yangi VIP Obyektlardan Birinchi Bo'lib Xabardor Bo'ling</h3>
+          <p>Yopiq sotuvlar va eksklyuziv takliflar haqida haftalik xabarnomaga obuna bo'ling.</p>
+        </div>
+        <form id="newsletterForm" class="newsletter-form" novalidate>
+          <input type="email" id="newsletterEmail" placeholder="Elektron pochtangizni kiriting..." required />
+          <button type="submit" class="btn btn-gold">Obuna bo'lish</button>
+        </form>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-crown"></i></span>
+            <div class="logo-text">
+              <span class="logo-title">ROYAL ESTATE</span>
+              <span class="logo-sub">LUXURY REALTY</span>
+            </div>
+          </a>
+          <p>O'zbekistonning eng nufuzli va hashamatli ko'chmas mulk platformasi. Biz bilan orzularingiz haqiqatga aylanadi.</p>
+          <div class="social-links">
+            <a href="https://t.me/royal_estate_uz" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+            <a href="https://instagram.com/royalestate.uz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Tezkor Havolalar</h4>
+          <a href="#home">Bosh sahifa</a>
+          <a href="#catalog">Uylar katalogi</a>
+          <a href="#favorites">Sevimlilar</a>
+          <a href="#about">Biz haqimizda</a>
+          <a href="#services">Xizmatlar</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Shaharlar</h4>
+          <a href="#catalog" data-city-link="Toshkent">Toshkent uylari</a>
+          <a href="#catalog" data-city-link="Samarqand">Samarqand uylari</a>
+          <a href="#catalog" data-city-link="Buxoro">Buxoro uylari</a>
+          <a href="#catalog" data-city-link="Andijon">Andijon uylari</a>
+          <a href="#catalog" data-city-link="Farg'ona">Farg'ona uylari</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Aloqa</h4>
+          <p><i class="fa-solid fa-phone"></i> +998 90 123 45 67</p>
+          <p><i class="fa-solid fa-phone"></i> +998 91 234 56 78</p>
+          <p><i class="fa-brands fa-telegram"></i> @royal_estate_uz</p>
+          <p><i class="fa-solid fa-location-dot"></i> Tashkent, Uzbekistan</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ROYAL ESTATE. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Property Details Modal -->
+  <div id="propertyModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog glass-panel">
+      <button class="modal-close" id="modalClose" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="modalBody" class="modal-body">
+        <!-- Dynamic Property Details Content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollTopBtn" class="scroll-top" aria-label="Tepaga qaytish">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
